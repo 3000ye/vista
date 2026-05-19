@@ -1,6 +1,6 @@
 # Vista
 
-vista 是一个 `fastapi-react-template`
+vista 是一个 `fastapi-react` 的 `full-stack-template`
 
 ## 目录结构
 

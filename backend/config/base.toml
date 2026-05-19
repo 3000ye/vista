@@ -1,0 +1,28 @@
+[mysql]
+[mysql.local]
+MYSQL_URL = "mysql+pymysql://{user}:{password}@{host}:{port}/{table_name}?charset=utf8"
+USER = "root"
+PASSWORD = "rootmysql"
+HOST = "127.0.0.1"
+PORT = 3306
+TABLE_NAME = "vista"
+
+[redis]
+HOST = "xxxxxxxxxxxxxx"
+PORT = "xxxxxxxxxxxxxx"
+PASSWORD = "xxxxxxxxxxxxxx"
+
+[auth]
+SECRET_KEY = "data_vista"
+ALGORITHM = "HS256"
+
+[ossbrowser]
+ACCESS_KEY_ID = "xxxxxxxxxxxxxx"
+ACCESS_KEY_SECRET = "xxxxxxxxxxxxxx"
+
+[jarvis]
+CLIENT_ID = "xxxxxxxxxxxxxx"
+CLIENT_SECRET = "xxxxxxxxxxxxxx"
+CORP_ID = "xxxxxxxxxxxxxx"
+DEPT_ID = 11111111111111
+ROBOT_CODE = "xxxxxxxxxxxxxx"

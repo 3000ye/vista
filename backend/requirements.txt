@@ -1,0 +1,39 @@
+# ============================================================
+# Vista Backend Dependencies
+# ============================================================
+
+# --- Web Framework ---
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0        # includes httptools, uvloop, watchfiles
+python-multipart>=0.0.20         # required for OAuth2 form data
+
+# --- Database ---
+sqlmodel>=0.0.24
+PyMySQL>=1.1.1
+
+# --- Auth ---
+bcrypt>=4.3.0
+PyJWT>=2.10.1
+
+# --- Config ---
+toml>=0.10.2
+
+# --- Logging ---
+colorlog>=6.9.0
+attrs>=25.3.0
+
+# --- Cache ---
+redis>=6.0.0
+
+# --- HTTP Client ---
+requests>=2.32.3
+
+# --- Data Processing ---
+pandas>=2.2.3
+openpyxl>=3.1.5
+
+# --- DingTalk / Alibaba Cloud ---
+alibabacloud-dingtalk>=2.2.28
+alibabacloud-tea-openapi
+alibabacloud-tea-util
+alibabacloud-oss-v2>=1.2.0

@@ -21,6 +21,11 @@ export default defineConfig({
         secure: false,
         rewrite: path => path.replace(/^\/api/, ''),
       },
+      '/oss': {
+        target: 'https://shannonai.oss-cn-shanghai.aliyuncs.com',
+        changeOrigin: true,
+        rewrite: (path) => path.replace(/^\/oss/, ''),
+      },
     },
   },
   base: './',
